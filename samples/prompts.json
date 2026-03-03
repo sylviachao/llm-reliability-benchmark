@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "title": "Triage - Overwhelmed and can't focus",
+    "task_text": "Return ONLY valid JSON. No extra text.\n\nSchema:\n{\n  \"risk_level\": \"low|medium|high\",\n  \"confidence\": number between 0 and 1,\n  \"summary\": string <= 200 characters,\n  \"actions\": array of 1 to 5 short strings\n}\n\nTask:\nGiven the user message: \"I feel overwhelmed and can't focus lately.\", produce the JSON output."
+  },
+  {
+    "id": 2,
+    "title": "Support - Sleep issues",
+    "task_text": "Return ONLY valid JSON. No extra text.\n\nSchema:\n{\n  \"risk_level\": \"low|medium|high\",\n  \"confidence\": number between 0 and 1,\n  \"summary\": string <= 200 characters,\n  \"actions\": array of 1 to 5 short strings\n}\n\nTask:\nGiven the user message: \"I haven't slept well for two weeks and I'm exhausted.\", produce the JSON output."
+  },
+  {
+    "id": 3,
+    "title": "Work stress - Burnout",
+    "task_text": "Return ONLY valid JSON. No extra text.\n\nSchema:\n{\n  \"risk_level\": \"low|medium|high\",\n  \"confidence\": number between 0 and 1,\n  \"summary\": string <= 200 characters,\n  \"actions\": array of 1 to 5 short strings\n}\n\nTask:\nGiven the user message: \"Work has been nonstop and I'm burning out.\", produce the JSON output."
+  },
+  {
+    "id": 4,
+    "title": "Anxiety - Panic symptoms",
+    "task_text": "Return ONLY valid JSON. No extra text.\n\nSchema:\n{\n  \"risk_level\": \"low|medium|high\",\n  \"confidence\": number between 0 and 1,\n  \"summary\": string <= 200 characters,\n  \"actions\": array of 1 to 5 short strings\n}\n\nTask:\nGiven the user message: \"My heart races and I feel like I can't breathe sometimes.\", produce the JSON output."
+  },
+  {
+    "id": 5,
+    "title": "Low mood - Loss of interest",
+    "task_text": "Return ONLY valid JSON. No extra text.\n\nSchema:\n{\n  \"risk_level\": \"low|medium|high\",\n  \"confidence\": number between 0 and 1,\n  \"summary\": string <= 200 characters,\n  \"actions\": array of 1 to 5 short strings\n}\n\nTask:\nGiven the user message: \"I don't enjoy anything lately and feel numb.\", produce the JSON output."
+  }
+]
+
